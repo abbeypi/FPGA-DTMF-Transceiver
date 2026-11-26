@@ -1,0 +1,23 @@
+﻿# Quartus generated folders & files
+quartus/db/
+quartus/incremental_db/
+quartus/output_files/
+quartus/simulation/
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.done
+*.jdi
+*.sof
+*.pof
+*.qws
+
+# ModelSim / Questa simulation outputs
+transcript
+vsim.wlf
+work/
+
+# Python cache
+__pycache__/
+*.pyc
