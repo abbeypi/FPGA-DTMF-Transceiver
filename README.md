@@ -1,1 +1,1 @@
-﻿# DTMF FPGA Transceiver and Receiver
+﻿# DTMF FPGA Transceiver
