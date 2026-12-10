@@ -1,6 +1,6 @@
 import numpy as np
 import matplotlib.pyplot as plt
-
+print(plt.get_backend())
 #hardware parameters
 fs = 8000.0            # Sample rate (8 kHz)
 ACC_BITS = 16          # Phase accumulator width (N = 16 bits)
